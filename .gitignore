@@ -2,3 +2,4 @@ __pycache__\
 *.pyc
 .DS_Store
 sample_data/sample_dirty_cleaned.csv
+venv
