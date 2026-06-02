@@ -1,41 +1,53 @@
-# 🧹 Data Cleaner
+# Data Cleaner
 
-Uno strumento Python per pulire file CSV ed Excel.
-Disponibile sia con interfaccia grafica che da terminale.
+Scalable framework for cleaning structured files (CSV, Excel, ...).
+Available with both graphical and command line interfaces.
 
-## Funzionalità
+## Features
 
-- Rimozione righe duplicate
-- Eliminazione righe e colonne vuote
-- Rimozione spazi bianchi dal testo
-- Normalizzazione nomi colonne
-- Gestione valori mancanti (media, mediana, zero)
-- Modalità MySQL: rimozione accenti, caratteri speciali e newline per importazione diretta in MySQL
+- Removing duplicate rows
+- Deleting empty rows and columns
+- Columns name normalization
+- Missing value management (mean, median, zero)
+- Database mode: Remove accents, special characters, and newlines for direct import into DB structure
 
-## Installazione
+## Settings
 
-Assicurati di avere Python 3.10 o superiore, poi installa le dipendenze:
+Make sure you have Python 3.10 or higher, then install the dependencies:
 
+```powershell
 pip install -r requirements.txt
+```
 
-## Download 
+## Download
 
-### Scarica lo zip ( consigliato se non usi Git )
-1. Clicca il pulsante verde "Code" in alto a destra
-2. Clicca "Download ZIP"
-3. Decomprimi il file scaricato
+### If you don't use Git:
+1. Click the "Code" button at the top right
+2. Click "Download ZIP"
+3. Unzip the downloaded file
 
-## Utilizzo
+## Usage
 
-### Modalità MySQL
-Attiva questa modalità se vuoi importare file puliti in MySQL.
-Rimuove automaticamente accenti, apostrofi, vigolette e newline.
+### Database mode
 
-GUI: spunta "Modalità MySQL" prima di premere "Pulisci il file"
-CLI: aggiungi --mysql-mode al comando
+> In this version only MySQL has been mapped
 
-### Interfaccia grafica
+Enable this mode if you want to import clean files into DB.
+Automatically removes accents, apostrophes, quotation marks, and newlines.
+
+**GUI**: tick "MySQL mode" 
+**CLI**: add `--mysql-mode` at command line
+
+### GUI
+
+```powershell
 python3 gui/app.py
+```
 
-### Terminale
-python3 cli/clean.py --file tuofile.csv
+
+### CLI
+
+```powershell
+python3 cli/clean.py --file yourfile.csv
+```
+
