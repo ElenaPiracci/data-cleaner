@@ -22,7 +22,7 @@ pip install -r requirements.txt
 
 ### Scarica lo zip ( consigliato se non usi Git )
 1. Clicca il pulsante verde "Code" in alto a destra
-2. 2 Clicca "Download ZIP"
+2. Clicca "Download ZIP"
 3. Decomprimi il file scaricato
 
 ## Utilizzo
