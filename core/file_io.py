@@ -25,7 +25,7 @@ def load_file(path: str):
     
     # Se è un CSV lo legge con Pandas
     if ext == ".csv":
-        return pd.read_csv(path)
+        return pd.read_csv(path, on_bad_lines='skip')  # Salta le righe malformate
     # Se è un Excel lo legge con pandas usando openpyxl
     else:
         return pd.read_excel(path)
