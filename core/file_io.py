@@ -25,10 +25,12 @@ def load_file(path: str):
     
     # Se è un CSV lo legge con Pandas
     if ext == ".csv":
-        return pd.read_csv(path, on_bad_lines='skip')  # Salta le righe malformate
-    # Se è un Excel lo legge con pandas usando openpyxl
-    else:
-        return pd.read_excel(path)
+        for enc in ("utf-8", "latin-1", "cp1252"):
+            try:
+                return pd.read_csv(path, on_bad_lines="skip", encoding=enc)
+            except UnicodeDecodeError:
+                continue
+            raise ValueError("Impossibile leggere il file. Prova a salvarlo come UTF-8")
     
 
 def save_file(df, path: str):
