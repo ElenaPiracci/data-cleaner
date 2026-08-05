@@ -104,7 +104,8 @@ class App(tk.Tk):
         path = filedialog.asksaveasfilename(
             title="Salva file pulito",
             filetypes=[("CSV", "*.csv"), ("Excel", "*.xlsx")],
-            defaultextension=".csv"
+            defaultextension=".csv",
+            initialfile="file_pulito.csv"
         )
         if path:
             self.output_var.set(path)
